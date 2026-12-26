@@ -1,9 +1,7 @@
 Iris Flower Classification Using Machine Learning
 
 About the Project:
-This project focuses on understanding the fundamentals of Machine Learning through data classification using the Iris Flower Dataset.
-
-Developed as part of my Artificial Intelligence internship at DecodeLabs, this project explores how machine learning can identify flower species based on their physical measurements.
+This is my 2nd project as an intern at Decodelabs. This project focuses on understanding the fundamentals of Machine Learning through data classification using the Iris Flower Dataset.
 
 Project Objective:
 To explore the Iris dataset, understand its features and target labels, and build a classification model that predicts the species of Iris flowers.
